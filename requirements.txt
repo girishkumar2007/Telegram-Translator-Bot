@@ -1,2 +1,11 @@
 python-telegram-bot==22.8
 deep-translator==1.11.4
+easyocr
+PyMuPDF
+gTTS
+python-dotenv
+torch
+torchvision
+Pillow
+numpy
+opencv-python-headless

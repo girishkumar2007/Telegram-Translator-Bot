@@ -16,7 +16,7 @@ import os
 from dotenv import load_dotenv
 load_dotenv()
 
-BOT_TOKEN = os.getenv("8634021463:AAGA0mtA_4jlCWGzkNDX-ovozKpXX51wMJU")
+BOT_TOKEN = os.getenv("my_token")
 
 from dotenv import load_dotenv
 import os
